@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ravi | B.Tech CSE Portfolio</title>
+<style>
+:root{
+  --bg:#0b1120; --surface:#111a2e; --line:#1f2d4a; --text:#e2e8f0; --muted:#94a3b8; --accent:#38bdf8;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Georgia,"Times New Roman",serif;line-height:1.65;font-size:17px}
+h1,h2,h3,nav,.badge,.pill,.btn,footer{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,.btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+nav{position:sticky;top:0;z-index:10;background:rgba(11,17,32,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav .in{max-width:900px;margin:0 auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+nav strong{font-size:1.05rem}
+nav ul{list-style:none;margin:0;padding:0;display:flex;gap:20px}
+nav ul a{color:var(--muted);text-decoration:none;font-size:.95rem}
+nav ul a:hover{color:var(--accent)}
+main{max-width:900px;margin:0 auto;padding:0 20px}
+.hero{padding:80px 0 48px}
+.badge{display:inline-block;border:1px solid var(--accent);color:var(--accent);padding:4px 14px;border-radius:999px;font-size:.85rem}
+.hero h1{font-size:clamp(2.4rem,7vw,4rem);line-height:1.1;margin:20px 0 14px;letter-spacing:-.02em}
+.hero p{color:var(--muted);max-width:560px;margin:0;font-size:1.1rem}
+section{padding:44px 0;border-top:1px solid var(--line)}
+h2{font-size:1.6rem;margin:0 0 20px}
+.goal{margin-top:22px;padding:16px 20px;border-left:4px solid var(--accent);background:var(--surface);border-radius:0 8px 8px 0}
+.goal h3{margin:0 0 4px;font-size:1rem;color:var(--accent)}
+.goal p{margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:20px;display:flex;flex-direction:column}
+.card h3{margin:0 0 4px;font-size:1.1rem}
+.lang{color:var(--accent);font-size:.85rem;font-family:"Segoe UI",system-ui,sans-serif;margin-bottom:10px}
+.card p{margin:0 0 16px;color:var(--muted);font-size:.98rem;flex:1}
+.btn{display:inline-block;align-self:flex-start;background:var(--accent);color:#06101f;text-decoration:none;font-weight:600;padding:8px 16px;border-radius:6px;font-size:.9rem}
+.btn:hover{background:#7dd3fc}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.pill{background:#0b1730;border:1px solid var(--accent);color:var(--accent);padding:4px 14px;border-radius:999px;font-size:.88rem}
+.contact p{margin:0 0 8px}
+footer{border-top:1px solid var(--line);text-align:center;color:var(--muted);padding:28px 20px;font-size:.9rem}
+@media (max-width:560px){
+  nav .in{flex-direction:column;gap:6px}
+  nav ul{gap:14px}
+  .hero{padding:48px 0 32px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="in">
+    <strong>Ravi</strong>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+  <header class="hero">
+    <span class="badge">3rd Semester &bull; B.Tech CSE &bull; REVA University</span>
+    <h1>Hi, I&rsquo;m Ravi.</h1>
+    <p>I am learning programming one step at a time and keeping my work public on GitHub.</p>
+  </header>
+
+  <section id="about">
+    <h2>About</h2>
+    <p>I am a 3rd Semester B.Tech Computer Science and Engineering student at REVA University, Bengaluru. I enjoy learning programming step by step and solving problems logically. Through my Portfolio Building coursework, I keep my code, teamwork and problem solving documented in public GitHub repositories.</p>
+    <div class="goal">
+      <h3>Career &amp; Learning Goal</h3>
+      <p>Strengthen my Data Structures and Algorithms skills, become a software developer, and start with an internship.</p>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>Hello World</h3>
+        <div class="lang">C</div>
+        <p>My first GitHub repository, where I practiced creating files, making commits and pushing code.</p>
+        <a class="btn" href="https://github.com/ravikore108/Hello-world" target="_blank" rel="noopener">View repository</a>
+      </article>
+      <article class="card">
+        <h3>Pair Programming Collaboration</h3>
+        <div class="lang">Teamwork</div>
+        <p>I worked with a classmate on a shared coding task, taking turns as driver and navigator, and kept a collaboration log.</p>
+      </article>
+      <article class="card">
+        <h3>LeetCode Solutions</h3>
+        <div class="lang">C++</div>
+        <p>Beginner-level LeetCode problems with documented progress.</p>
+        <a class="btn" href="https://github.com/ravikore108/leetcode-solutions" target="_blank" rel="noopener">View repository</a>
+      </article>
+      <article class="card">
+        <h3>HackerRank 3rd Sem Portfolio</h3>
+        <div class="lang">C++</div>
+        <p>My 3rd semester HackerRank programming portfolio.</p>
+        <a class="btn" href="https://github.com/ravikore108/HackerRank-3rdSem-Portfolio" target="_blank" rel="noopener">View repository</a>
+      </article>
+      <article class="card">
+        <h3>Mini Project</h3>
+        <div class="lang">C</div>
+        <p>My mini project repository for the semester.</p>
+        <a class="btn" href="https://github.com/ravikore108/MINIPROJECT_R25EF215" target="_blank" rel="noopener">View repository</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Programming Languages</h3>
+        <div class="pills"><span class="pill">C</span><span class="pill">C++</span></div>
+      </div>
+      <div class="card">
+        <h3>Tools &amp; Platforms</h3>
+        <div class="pills"><span class="pill">Git</span><span class="pill">GitHub</span><span class="pill">VS Code</span><span class="pill">GitHub Pages</span></div>
+      </div>
+      <div class="card">
+        <h3>Concepts</h3>
+        <div class="pills"><span class="pill">Problem Solving</span><span class="pill">Data Structures (basics)</span><span class="pill">Teamwork</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>GitHub: <a href="https://github.com/ravikore108" target="_blank" rel="noopener">github.com/ravikore108</a></p>
+    <p>Email: <a href="mailto:ravikore108@gmail.com">ravikore108@gmail.com</a></p>
+  </section>
+</main>
+
+<footer>Ravi &bull; SRN R25EF215 &bull; REVA University, Bengaluru</footer>
+
+</body>
+</html>
